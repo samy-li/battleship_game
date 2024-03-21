@@ -13,3 +13,18 @@ void initialiser_statistiques(Statistiques *stats) {
     stats->nombre_lettres_sans_doublons = 0;
     stats->dernier_navire_coule[0] = '\0';
 }
+
+void ecrire_statistiques_fichier(const char *nom_fichier, Statistiques *stats) {
+    FILE *fichier = fopen(nom_fichier, "w");
+    if (fichier != NULL) {
+        fprintf(fichier, "Nombre total de coups : %d\n", stats->coups_total);
+        fprintf(fichier, "Nombre de coups a l'eau : %d\n", stats->coups_a_l_eau);
+        fprintf(fichier, "Nombre de coups deja joues : %d\n", stats->coups_deja_joue);
+        fprintf(fichier, "Nombre de coups touches : %d\n", stats->coups_touche);
+        fprintf(fichier, "Lettres uniques du nom du premier navire touche : %d\n", stats->nombre_lettres_sans_doublons);
+        fprintf(fichier, "Nom du dernier navire coule : %s\n", stats->dernier_navire_coule);
+        fclose(fichier);
+    } else {
+        printf("Erreur : Impossible d'ouvrir le fichier pour ecrire les statistiques.\n");
+    }
+}
