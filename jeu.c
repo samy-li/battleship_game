@@ -93,3 +93,16 @@ void placer_navire(int **plateau, int taille_plateau, Navire *nav) {
         }
     }
 }
+
+char* nom_navire(Navire nav){
+   if(nav.taille == 2){
+      return "Torpilleur\0";
+   }else if(nav.taille == 3){
+      return "Contre-torpilleur\0";
+   }else if(nav.taille == 4){
+      return "Croisuer\0";
+   }else if(nav.taille == 5){
+      return "Porte-avion\0";
+   }
+   return 0;
+}
