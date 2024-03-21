@@ -52,6 +52,20 @@ int main(int argc, char *argv[]){
    nav[4] = initialisation_navire(5, taille_plateau);
 
 
+   // Validation des navires et mise a jour du plateau
+   for (int i = 0; i < NBR_NAVIRES; i++) {
+      while (est_valide(plateau, taille_plateau, &nav[i]) != 1) {
+         int taille_nav = nav[i].taille;
+         nav[i] = initialisation_navire(taille_nav, taille_plateau); // Regenerer le navire si invalide
+       }
+        // Mise a jour du plateau de jeu avec le navire valide
+       placer_navire(plateau, taille_plateau, &nav[i]);
+    }
+
+    // Affichage du plateau
+   printf("Debut du jeu :\n");
+   afficher_grille(plateau, prop, taille_plateau); 
+
 
    return 0;
 }
