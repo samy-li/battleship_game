@@ -26,7 +26,8 @@ int main(int argc, char *argv[]){
       exit(-1);
    }
 
-   // Demander au joeur de saisir la taille du plateau
+
+   // Demander au joeur de saisir la taille du plateau(min 6 et max 100)
    do {
     printf("Saisissez la taille du plateau (minimum 6 et maximum 100)\n");
         scanf("%d", &taille_plateau);
