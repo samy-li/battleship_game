@@ -40,6 +40,10 @@ int main(int argc, char *argv[]){
         scanf("%d", &taille_plateau);
      } while (taille_plateau < 6 || taille_plateau > 100);
 
+   // Initialision du plateau de jeu et la matrice prop
+   initialisation_plateau(&plateau, taille_plateau);
+   initialisation_plateau(&prop, taille_plateau);
+
 
    return 0;
 }
