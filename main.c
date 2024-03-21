@@ -87,7 +87,7 @@ int main(int argc, char *argv[]){
 
    if(stat_mode){
       ecrire_statistiques_fichier(argv[2],&stats);
-      printf("Le fichier %s a ete genere avec succes!\n", argv[20]);
+      printf("Le fichier %s a ete genere avec succes!\n", argv[2]);
    }
 
    return 0;
