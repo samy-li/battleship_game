@@ -76,6 +76,11 @@ int main(int argc, char *argv[]){
       if(stat_mode){
         mettre_a_jour_statistiques(&stats,nb_coup, nb_coup_eau, nb_deja_joue,nb_coup_touche, dernier_nav, nb_lettre_sans_d);
       }
+   }
+
+
+   printf("Bravo !! Vous avez gagne en %d coups.\n", nb_coup);
 
    return 0;
+
 }
