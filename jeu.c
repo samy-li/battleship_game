@@ -63,3 +63,33 @@ int est_valide(int **plateau, int taille_plateau, Navire *nav) {
 
     return 1; // Le placement est valide
 }
+
+Navire initialisation_navire(int taille, int taille_plateau) {
+    int sens = nb_aleatoire(4);
+    Case premiere_case = {nb_aleatoire(taille_plateau), nb_aleatoire(taille_plateau)};
+    Navire navire = {sens, premiere_case, taille};
+    return navire;
+}
+
+void placer_navire(int **plateau, int taille_plateau, Navire *nav) {
+    int x = nav->premiere_case.x;
+    int y = nav->premiere_case.y;
+
+    if (nav->sens == 0) { // direction vers le haut
+        for (int j = 0; j < nav->taille; j++) {
+            plateau[x - j][y] = 1;
+        }
+    } else if (nav->sens == 1) { // direct a droite
+        for (int j = 0; j < nav->taille; j++) {
+            plateau[x][y + j] = 1;
+        }
+    } else if (nav->sens == 2) { // direction en bas
+        for (int j = 0; j < nav->taille; j++) {
+            plateau[x + j][y] = 1;
+        }
+    } else if (nav->sens == 3) { // direction a gauche
+        for (int j = 0; j < nav->taille; j++) {
+            plateau[x][y - j] = 1;
+        }
+    }
+}
