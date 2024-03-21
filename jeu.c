@@ -172,3 +172,19 @@ void proposition_joueur(int ***plateau, int ***prop, int *nb_coule, int *nb_coup
         (*nb_coup_eau) ++;
     }
 }
+
+void afficher_grille(int **plateau, int **prop, int taille_plateau) {
+    for (int i = 0; i < taille_plateau; i++) {
+        for (int j = 0; j < taille_plateau; j++) {
+            if(prop[i][j] != -1){
+            printf(". ");
+            }else if(plateau[i][j] == 1 && prop[i][j] == -1){
+               printf("X ");
+            }else if(plateau[i][j] == 0 && prop[i][j] == -1){
+               printf("O ");
+            }
+
+    }
+    printf("\n");
+}
+}
