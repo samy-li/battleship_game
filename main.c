@@ -85,6 +85,11 @@ int main(int argc, char *argv[]){
    liberer_plateau(plateau, taille_plateau);
    liberer_plateau(prop, taille_plateau);
 
+   if(stat_mode){
+      ecrire_statistiques_fichier(argv[2],&stats);
+      printf("Le fichier %s a ete genere avec succes!\n", argv[20]);
+   }
+
    return 0;
 
 }
