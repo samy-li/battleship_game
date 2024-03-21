@@ -14,6 +14,23 @@ void initialiser_statistiques(Statistiques *stats) {
     stats->dernier_navire_coule[0] = '\0';
 }
 
+
+void mettre_a_jour_statistiques(Statistiques *stats, int nb_coup,int nb_coup_eau, int nb_coup_deja_joue, int nb_coup_touche, char *nom_dernier_nav_coule, int nb_lettre_s_d) {
+    stats->coups_total = nb_coup;
+    stats->coups_a_l_eau = nb_coup_eau;
+    stats->coups_deja_joue = nb_coup_deja_joue;
+    stats->coups_touche = nb_coup_touche;
+     if (nom_dernier_nav_coule != NULL) {
+        strncpy(stats->dernier_navire_coule, nom_dernier_nav_coule, sizeof(stats->dernier_navire_coule) - 1);
+        stats->dernier_navire_coule[sizeof(stats->dernier_navire_coule) - 1] = '\0';
+    } else {
+        stats->dernier_navire_coule[0] = '\0';
+    }
+
+    stats->nombre_lettres_sans_doublons = nb_lettre_s_d;
+
+
+}
 void ecrire_statistiques_fichier(const char *nom_fichier, Statistiques *stats) {
     FILE *fichier = fopen(nom_fichier, "w");
     if (fichier != NULL) {
