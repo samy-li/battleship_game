@@ -1,5 +1,4 @@
-#ifndef STATISTIQUES_H
-#define STATISTIQUES_H
+
 
 
 // structure qui permettra de representer le contenu du fichier
