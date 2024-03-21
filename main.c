@@ -65,7 +65,17 @@ int main(int argc, char *argv[]){
     // Affichage du plateau
    printf("Debut du jeu :\n");
    afficher_grille(plateau, prop, taille_plateau); 
-
+   
+      // Jouer tant qu'il reste des navires non coules
+   while (nb_coule < NBR_NAVIRES) {
+      proposition_joueur(&plateau, &prop, &nb_coule, &nb_coup, nb_touche_nav, taille_plateau, nav, &nb_coup_eau, &nb_deja_joue, &nb_coup_touche,dernier_nav, &nb_lettre_sans_d, NBR_NAVIRES);
+      //system("cls");
+      printf("Plateau apres votre proposition :\n");
+      afficher_grille(plateau, prop, taille_plateau);
+         printf("nombre de navires coules %d\n", nb_coule);
+      if(stat_mode){
+        mettre_a_jour_statistiques(&stats,nb_coup, nb_coup_eau, nb_deja_joue,nb_coup_touche, dernier_nav, nb_lettre_sans_d);
+      }
 
    return 0;
 }
