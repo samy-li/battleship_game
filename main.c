@@ -81,6 +81,10 @@ int main(int argc, char *argv[]){
 
    printf("Bravo !! Vous avez gagne en %d coups.\n", nb_coup);
 
+   // Liberation de la memoire allouee dynamiquement
+   liberer_plateau(plateau, taille_plateau);
+   liberer_plateau(prop, taille_plateau);
+
    return 0;
 
 }
