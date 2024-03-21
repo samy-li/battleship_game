@@ -157,10 +157,9 @@ void proposition_joueur(int ***plateau, int ***prop, int *nb_coule, int *nb_coup
 
                 // Verifier si le navire est coule
                 if (nb_touche_nav[i] == taille) {
-                    printf("Le %s de taille %d a coule!\n",nom_navire(nav[i]), i, taille);
+                    printf("Le %s de taille %d a coule!\n",nom_navire(nav[i]), taille);
                     (*nb_coule)++;
                     printf("%s \n", nom_navire(nav[i]));
-                    char nom_nav[50];
                     strcpy(nom_dernier_nav_coule, nom_navire(nav[i]));
                     break;
                 }
