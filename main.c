@@ -18,6 +18,11 @@ int main(int argc, char *argv[]){
    int nb_coup_touche = 0;
    char dernier_nav[50];
    int nb_lettre_sans_d = 0;
+   // permet de definir si le joueur veut des statistques
+   bool stat_mode = false;
+   Statistiques stats;
+   Navire nav[NBR_NAVIRES];
+   int nb_touche_nav[NBR_NAVIRES] = {0};
 
    if (argc == 3 && strcmp(argv[1], "-S")== 0){
       printf("Le mode statistique est active un fichier nome %s sera genere\n", argv[2]);
