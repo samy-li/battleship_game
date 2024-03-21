@@ -45,3 +45,25 @@ void ecrire_statistiques_fichier(const char *nom_fichier, Statistiques *stats) {
         printf("Erreur : Impossible d'ouvrir le fichier pour ecrire les statistiques.\n");
     }
 }
+
+int nombre_lettres_sans_doublons(char chaine[]) {
+    int occurences[26] = {0}; // Tableau pour compter les occurrences de chaque lettre (26 lettres de l'alphabet)
+    // Parcourir la chaine de caracteres
+    for (int i = 0; i < strlen(chaine); i++) {
+        char c = tolower(chaine[i]);
+        // Ignorer les caracteres qui ne sont pas des lettres
+        if (c >= 'a' && c <= 'z') {
+            occurences[chaine[i] - 'a']++; // Incrementer le compteur pour la lettre correspondante
+        }
+    }
+
+    int count = 0;
+    // Parcourir le tableau d'occurrences pour compter le nombre de lettres sans doublons
+    for (int j = 0; j < 26; j++) {
+        if (occurences[j] == 1) {
+            count++;
+        }
+    }
+
+    return count;
+}
