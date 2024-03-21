@@ -29,3 +29,11 @@ void initialisation_plateau(int ***plateau, int taille_plateau) {
         }
     }
 }
+
+void liberer_plateau(int **plateau, int taille_plateau) {
+    for (int i = 0; i < taille_plateau; i++) {
+        free(plateau[i]);
+    }
+    free(plateau);
+}
+
