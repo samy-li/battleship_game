@@ -44,6 +44,14 @@ int main(int argc, char *argv[]){
    initialisation_plateau(&plateau, taille_plateau);
    initialisation_plateau(&prop, taille_plateau);
 
+   // Generation des navires
+   nav[0] = initialisation_navire(2, taille_plateau);
+   nav[1] = initialisation_navire(3, taille_plateau);
+   nav[2] = initialisation_navire(3, taille_plateau);
+   nav[3] = initialisation_navire(4, taille_plateau);
+   nav[4] = initialisation_navire(5, taille_plateau);
+
+
 
    return 0;
 }
