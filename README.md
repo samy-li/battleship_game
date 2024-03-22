@@ -2,7 +2,7 @@
 
 ## Description du jeu
 
-La bataille navale est un jeu de stratégie classique où deux joueurs s'affrontent sur un plateau composé de cases. Chaque joueur place secrètement ses navires sur son propre plateau, puis les joueurs s'alternent pour tenter de deviner et de toucher les navires adverses en lançant des attaques sur les cases du plateau de l'adversaire.
+Le jeu de la bataille navale est un jeu classique ou un joueur choisit des cases sur un plateau qui abritent des navires.
 
 ## Fonctionnalités du jeu
 
@@ -26,5 +26,8 @@ ou:
 - Vous pouvez également lancer le jeu avec l'option `-S` et spécifier un fichier de sortie pour activer la collecte de statistiques sur les données du jeu. Par exemple :
 ```bataille -S stats.txt```
 
+## Auteur
 
+Ce jeu a été développé par Samy Limani.
+Code Permanent : LIMS85270101
 
