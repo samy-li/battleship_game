@@ -58,7 +58,7 @@ int main(int argc, char *argv[]){
          nav[i] = initialisation_navire(taille_nav, taille_plateau); // Regenerer le navire si invalide
        }
         // Mise a jour du plateau de jeu avec le navire valide
-       placer_navire(plateau, taille_plateau, &nav[i]);
+       placer_navire(plateau,  &nav[i]);
     }
 
     // Affichage du plateau
