@@ -79,7 +79,7 @@ Navire initialisation_navire(int taille, int taille_plateau);
  * @param taille_plateau    La taille du plateau de jeu.
  * @param nav               Le navire a placer.
  */
-void placer_navire(int **plateau, int taille_plateau, Navire *nav);
+void placer_navire(int **plateau, Navire *nav);
 
 
 /**

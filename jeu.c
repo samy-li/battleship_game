@@ -71,7 +71,7 @@ Navire initialisation_navire(int taille, int taille_plateau) {
     return navire;
 }
 
-void placer_navire(int **plateau, int taille_plateau, Navire *nav) {
+void placer_navire(int **plateau, Navire *nav) {
     int x = nav->premiere_case.x;
     int y = nav->premiere_case.y;
 
