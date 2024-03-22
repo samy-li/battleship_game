@@ -49,7 +49,7 @@ void ecrire_statistiques_fichier(const char *nom_fichier, Statistiques *stats) {
 int nombre_lettres_sans_doublons(char chaine[]) {
     int occurences[26] = {0}; // Tableau pour compter les occurrences de chaque lettre (26 lettres de l'alphabet)
     // Parcourir la chaine de caracteres
-    for (int i = 0; i < strlen(chaine); i++) {
+    for (size_t i = 0; i < strlen(chaine); i++) {
         char c = tolower(chaine[i]);
         // Ignorer les caracteres qui ne sont pas des lettres
         if (c >= 'a' && c <= 'z') {
