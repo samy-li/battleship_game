@@ -14,7 +14,6 @@ int main(int argc, char *argv[]){
    int nb_coup = 0;
    int nb_coup_eau = 0;
    int nb_deja_joue = 0;
-   int nb_nav_touche = 0;
    int nb_coup_touche = 0;
    char dernier_nav[50];
    int nb_lettre_sans_d = 0;
