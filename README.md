@@ -14,14 +14,17 @@ La bataille navale est un jeu de stratégie classique où deux joueurs s'affront
 
 ## Compilation du jeu
 
-Pour compiler le jeu, exécutez la commande suivante dans votre terminal : 
+Pour compiler le jeu, ouvrez un terminal et rendez vous au répertoire du jeu et exécutez la commande suivante : 
+```make ```
+ou:
+ ```gcc main.c jeu.c stats.c -o bataille```
 
 
 
 ## Options de jeu
 
-- Vous pouvez également lancer le jeu avec l'option `-S` pour activer la collecte de statistiques sur les données du jeu. Par exemple :
-
+- Vous pouvez également lancer le jeu avec l'option `-S` et spécifier un fichier de sortie pour activer la collecte de statistiques sur les données du jeu. Par exemple :
+```bataille -S stats.txt```
 
 
 
