@@ -6,14 +6,22 @@ La bataille navale est un jeu de stratégie classique où deux joueurs s'affront
 
 ## Fonctionnalités du jeu
 
-- **Initialisation du jeu** : Les joueurs disposent d'un plateau de jeu où placer leurs navires. Le nombre et la taille des navires sont prédéfinis. Les navires peuvent être placés horizontalement ou verticalement, mais ne peuvent pas se chevaucher.
+- **Initialisation du jeu** : Le joueur dispose d'un plateau de jeu où placer leurs navires. Le nombre et la taille des navires sont prédéfinis. Les navires peuvent être placés horizontalement ou verticalement, mais ne peuvent pas se chevaucher.
   
-- **Déroulement du jeu** : Les joueurs s'alternent pour effectuer des tirs en choisissant les coordonnées (ligne et colonne) d'une case du plateau de l'adversaire à attaquer. L'adversaire indique si un navire est touché ou si c'est simplement de l'eau. Le jeu se poursuit jusqu'à ce que tous les navires d'un joueur soient coulés.
+- **Déroulement du jeu** : Le joueur effectue des tirs en choisissant les coordonnées (ligne et colonne) . Si un navire est touché ou si c'est simplement de l'eau. Lorsque toutes les cases d'un navire sont touchées celui-c coule, Le jeu se poursuit jusqu'à ce que tous les navires d'un joueur soient coulés.
 
-- **Fin du jeu** : Le jeu se termine lorsque tous les navires d'un joueur ont été coulés. Le joueur qui a coulé tous les navires ennemis remporte la partie.
+- **Fin du jeu** : Le jeu se termine lorsque tous les navires ont été coulés.
 
 ## Compilation du jeu
 
-Pour compiler le jeu, exécutez la commande suivante dans votre terminal :
+Pour compiler le jeu, exécutez la commande suivante dans votre terminal : 
+
+
+
+## Options de jeu
+
+- Vous pouvez également lancer le jeu avec l'option `-S` pour activer la collecte de statistiques sur les données du jeu. Par exemple :
+
+
 
 
